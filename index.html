@@ -1467,6 +1467,87 @@ h1,h2,h3{ font-family:inherit; font-weight:600; letter-spacing:-.01em; }
 .rail-stat:last-child{ border-bottom:0 !important; }
 .rail-num{ font-family:inherit !important; font-weight:700; }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style id="style-v2">
+@media screen{
+:root{--bg:#f3f5f9;--line:#e3e8f0;--text:#111c2e;--text-soft:#5a677b;}
+body,button,input,select,textarea,.panel>h3,.panel-head h3,.topbar h2,.login-visual-stats strong{font-family:"Figtree","Segoe UI",sans-serif;}
+.num,.comm-tab-value,.dash-hero-ca-amount,.pay-sum-item strong{font-variant-numeric:tabular-nums;letter-spacing:-.02em;}
+.topbar{background:var(--bg);box-shadow:none;border-bottom:1px solid var(--line);}
+.topbar h2{padding-left:0;font-size:23px;font-weight:800;}
+.topbar h2::before{display:none;}
+.panel,.dash-col-main .panel,.dash-col-side .panel{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(17,28,46,.05);}
+.panel>h3,.panel-head h3,.dash-col-main .panel>h3,.dash-col-side .panel>h3{text-transform:none;letter-spacing:0;font-size:17px;padding-left:0;border-left:0;color:var(--text);}
+.stats-grid{gap:12px;}
+.stat-card{border-radius:14px;box-shadow:none;padding:18px;}
+.stat-card .num{font-size:25px;font-weight:800;line-height:1.15;}
+.stat-card .label{margin-top:6px;line-height:1.35;}
+.stat-card.gold{background:var(--navy);border-color:var(--navy);color:#fff;}
+.stat-card.gold .num,.stat-card.gold .label,.stat-card.gold div,.stat-card.gold b{color:#fff;}
+.dash-hero{border-radius:18px;border-bottom:5px solid var(--red-accent);}
+.btn{border-radius:10px;min-height:40px;}
+.btn-sm{min-height:34px;}
+input:not([type=checkbox]):not([type=radio]),select,textarea{border-radius:10px;}
+:focus-visible{outline:3px solid var(--navy-light);outline-offset:2px;}
+.team-item{border-radius:12px;padding:15px 16px;margin-bottom:8px;}
+.team-item:hover{border-color:var(--navy-light);}
+.bd-saved-item{border-radius:14px;}
+}
+@media screen and (max-width:720px){
+.sidebar{flex-wrap:wrap;height:auto;padding:10px 12px 8px;gap:8px;}
+.nav{order:3;flex:0 0 100%;height:auto;gap:4px;}
+.nav button{flex-direction:column;gap:3px;min-width:68px;padding:8px 8px;font-size:11px;}
+.nav button span:not(.nav-badge):not(.hidden){display:block;}
+.stat-card{padding:14px;}
+.stat-card .num{font-size:20px;overflow-wrap:anywhere;}
+.topbar h2{font-size:20px;}
+input,select,textarea{font-size:16px;}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;}}
+</style>
+<style id="style-dashboard">
+@media screen{
+#screen-app{flex-direction:row;align-items:stretch;background:#eef1f6;}
+#screen-app .main{background:#eef1f6;}
+#screen-app .sidebar{background:#0d1b33;border-right:0;color:#c3cfe4;box-shadow:none;}
+#screen-app .sidebar-header{background:none;border-bottom:1px solid #223354;}
+#screen-app .sidebar-header h1{color:#fff;}
+#screen-app .sidebar-header p,#screen-app .sidebar-footer,#screen-app .sidebar-footer .role{color:#93a4c3;}
+#screen-app .sidebar-footer{border-top:1px solid #223354;}
+#screen-app .sidebar-footer strong,#screen-app .sidebar-footer .name{color:#fff;}
+#screen-app .sidebar-footer .btn{background:transparent;color:#fff;border:1px solid #38496c;}
+#screen-app .nav button{color:#c3cfe4;background:none;border-radius:8px;}
+#screen-app .nav button:hover{background:#1a2b4b;color:#fff;}
+#screen-app .nav button.active{background:var(--red-accent);color:#fff;}
+#screen-app .nav button.active::after{display:none;}
+#screen-app .nav-badge{background:#fff;color:var(--red-accent);}
+#screen-app .topbar{background:#fff;border-bottom:1px solid var(--line);}
+#screen-app .panel,#screen-app .stat-card{border-radius:8px;box-shadow:none;}
+#screen-app .stat-card{border-top:3px solid var(--navy);}
+#screen-app .stat-card.gold{background:#fff;color:var(--text);border-color:var(--line);border-top:3px solid var(--red-accent);}
+#screen-app .stat-card.gold .num{color:var(--red-accent);}
+#screen-app .stat-card.gold .label,#screen-app .stat-card.gold div:not(.num),#screen-app .stat-card.gold b{color:var(--text-soft);}
+#screen-app .panel>h3,#screen-app .panel-head{padding-bottom:12px;border-bottom:1px solid var(--line);}
+#screen-app .panel-head h3{border:0;padding:0;}
+}
+@media screen and (max-width:860px){
+#screen-app{flex-direction:row;}
+#screen-app .sidebar{position:sticky;top:0;bottom:auto;left:auto;right:auto;align-self:flex-start;flex:0 0 76px;width:76px;height:100vh !important;height:100dvh !important;flex-direction:column;flex-wrap:nowrap;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);gap:0;overflow:hidden;}
+#screen-app .sidebar-header{display:none;}
+#screen-app .nav{display:block;flex:1;width:100%;min-height:0;overflow-y:auto;overflow-x:hidden;padding:8px 5px;}
+#screen-app .nav li{margin-bottom:4px;}
+#screen-app .nav button{width:100%;min-width:0;flex-direction:column;gap:4px;padding:9px 2px;font-size:10px;line-height:1.2;}
+#screen-app .nav button span:not(.nav-badge):not(.hidden){display:block !important;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center;}
+#screen-app .nav button.active{background:var(--red-accent);color:#fff;}
+#screen-app .sidebar-footer{display:flex;justify-content:center;padding:8px 4px;}
+#screen-app .sidebar-footer>:not(.btn){display:none;}
+#screen-app .sidebar-footer .btn{font-size:0;width:100%;padding:8px;}
+#screen-app .content{padding:12px 10px 28px;min-width:0;}
+#screen-app .topbar{padding:10px 12px;}
+#screen-app .stats-grid{grid-template-columns:1fr;}
+#screen-app .panel{padding:14px 12px;}
+}
+</style>
 </head>
 <body>
 
@@ -1840,7 +1921,7 @@ h1,h2,h3{ font-family:inherit; font-weight:600; letter-spacing:-.01em; }
       <div class="view" data-view="validation" data-role="commercial">
         <div class="panel">
           <h3>Validation des contrats</h3>
-          <div class="notice">Pour chaque prospect, clique sur <strong>Valider</strong> pour ajouter la photo du contrat signe, confirmer le montant payé avec la capture d'écran du paiement, ou sur <strong>Refuser</strong> si le prospect n'a pas donne suite.</div>
+          <div class="notice">Pour chaque prospect, clique sur <strong>Valider</strong> pour confirmer le montant payé (les photos sont facultatives), ou sur <strong>Refuser</strong> si le prospect n'a pas donne suite.</div>
           <div class="fiche-list" id="validation-list"></div>
         </div>
       </div>
@@ -2362,7 +2443,7 @@ h1,h2,h3{ font-family:inherit; font-weight:600; letter-spacing:-.01em; }
 
         <div class="panel">
           <h3>Codes de paiement (bordereaux)</h3>
-          <div class="notice">💰 Génère un code aléatoire à 8 chiffres, copie-le, puis colle-le dans la fenêtre « Paiement effectué » d'un bordereau validé pour confirmer le paiement des commissions. Chaque code ne peut servir qu'une seule fois.</div>
+          <div class="notice">💰 Génère un code aléatoire à 8 chiffres, copie-le, puis colle-le dans la fenêtre « Valider le bordereau » pour soustraire les commissions. Chaque code ne peut servir qu'une seule fois.</div>
           <button type="button" class="btn btn-gold" id="generate-paycode-btn">+ Générer un code de paiement</button>
           <div class="code-new-box hidden" id="paycode-new-box"></div>
           <p class="muted" id="paycodes-summary" style="margin:16px 0 10px;font-size:13px;"></p>
@@ -2731,7 +2812,7 @@ h1,h2,h3{ font-family:inherit; font-weight:600; letter-spacing:-.01em; }
       <form id="validation-form">
         <input type="hidden" id="val-fiche-id">
         <div class="field">
-          <label>Photo du contrat signe</label>
+          <label>Photo du contrat signe (facultatif)</label>
           <label class="photo-drop" for="val-photo-input">Clique ici pour choisir une photo depuis ta galerie</label>
           <input type="file" id="val-photo-input" accept="image/*" style="display:none;">
           <div class="photo-preview" id="val-photo-preview"></div>
@@ -2781,7 +2862,7 @@ h1,h2,h3{ font-family:inherit; font-weight:600; letter-spacing:-.01em; }
             <input type="number" id="val-montant-confirm" min="1" placeholder="Ressaisir le même montant">
           </div>
           <div class="field">
-            <label>Capture d'écran du paiement</label>
+            <label>Capture d'écran du paiement (facultatif)</label>
             <label class="photo-drop" for="val-paiement-input">Clique ici pour ajouter la capture d'écran du paiement</label>
             <input type="file" id="val-paiement-input" accept="image/*" style="display:none;">
             <div class="photo-preview" id="val-paiement-preview"></div>
@@ -2860,7 +2941,7 @@ h1,h2,h3{ font-family:inherit; font-weight:600; letter-spacing:-.01em; }
           <input type="text" id="renew-police" placeholder="ex : POL-2026-00123" autocomplete="off">
         </div>
         <div class="field">
-          <label>Nouvelle attestation / photo du contrat signe *</label>
+          <label>Nouvelle attestation / photo du contrat signe (facultatif)</label>
           <label class="photo-drop" for="renew-photo-input">Clique ici pour choisir la nouvelle photo</label>
           <input type="file" id="renew-photo-input" accept="image/*" style="display:none;">
           <div class="photo-preview" id="renew-photo-preview"></div>
@@ -2870,7 +2951,7 @@ h1,h2,h3{ font-family:inherit; font-weight:600; letter-spacing:-.01em; }
           <input type="number" id="renew-montant" min="1" placeholder="ex : 150000">
         </div>
         <div class="field">
-          <label>Nouvelle capture d'ecran du paiement *</label>
+          <label>Nouvelle capture d'ecran du paiement (facultatif)</label>
           <label class="photo-drop" for="renew-paiement-input">Clique ici pour ajouter la nouvelle capture du paiement</label>
           <input type="file" id="renew-paiement-input" accept="image/*" style="display:none;">
           <div class="photo-preview" id="renew-paiement-preview"></div>
@@ -4419,7 +4500,7 @@ function renderAdminPayCodes(newCode){
   const box = document.getElementById("paycode-new-box");
   if(!box) return;
   if(newCode){
-    box.innerHTML = '<small>Nouveau code de paiement — copie-le puis colle-le dans « Paiement effectué »</small><div class="code-value">'+newCode+'</div>'
+    box.innerHTML = '<small>Nouveau code de paiement — copie-le puis colle-le dans « Valider le bordereau »</small><div class="code-value">'+newCode+'</div>'
       +'<button type="button" class="btn btn-ghost btn-sm" style="margin-top:10px;" data-copy="'+newCode+'">Copier le code</button>';
     box.classList.remove("hidden");
   } else { box.classList.add("hidden"); }
@@ -4643,11 +4724,6 @@ async function handleValidationSubmit(e){
     errBox.classList.remove("hidden");
     return;
   }
-  if(!pendingPaiementDataUrl){
-    errBox.textContent = "Merci d'ajouter la capture d'écran du paiement.";
-    errBox.classList.remove("hidden");
-    return;
-  }
   const nomSaisi = document.getElementById("val-carte-grise").value.trim();
   if(!nomSaisi){
     errBox.textContent = isAuto ? "Le nom figurant sur la carte grise est obligatoire." : "Merci d'indiquer le nom du client.";
@@ -4662,11 +4738,6 @@ async function handleValidationSubmit(e){
   }
   if(isAuto && !document.getElementById("val-numero-police").value.trim()){
     errBox.textContent = "Le numero de police est obligatoire pour valider un contrat automobile.";
-    errBox.classList.remove("hidden");
-    return;
-  }
-  if(!pendingPhotoDataUrl){
-    errBox.textContent = "Merci d'ajouter une photo du contrat signe.";
     errBox.classList.remove("hidden");
     return;
   }
@@ -4686,8 +4757,8 @@ async function handleValidationSubmit(e){
   c.statut = "valide";
   c.montant = Number(montant);
   c.montantConfirme = Number(montantConfirme);
-  c.photo = pendingPhotoDataUrl;
-  c.paiementCapture = pendingPaiementDataUrl;
+  if(pendingPhotoDataUrl) c.photo = pendingPhotoDataUrl;
+  if(pendingPaiementDataUrl) c.paiementCapture = pendingPaiementDataUrl;
   c.nomCarteGrise = nomSaisi;
   c.immatriculation = isAuto ? immatriculation : "";
   c.numeroPolice = isAuto ? document.getElementById("val-numero-police").value.trim() : "";
@@ -4827,23 +4898,13 @@ async function handleRenewalSubmit(e){
     errBox.classList.remove("hidden");
     return;
   }
-  if(!pendingRenewPhotoDataUrl){
-    errBox.textContent = "Merci d'ajouter la nouvelle attestation / photo du contrat signe.";
-    errBox.classList.remove("hidden");
-    return;
-  }
-  if(!pendingRenewPaiementDataUrl){
-    errBox.textContent = "Merci d'ajouter la nouvelle capture d'ecran du paiement.";
-    errBox.classList.remove("hidden");
-    return;
-  }
   const montant = document.getElementById("renew-montant").value;
   const previousCommissionPeriods = getCommissionPeriods(c).map(x=>Object.assign({},x));
   // On remplace les anciennes photos par les nouvelles (meme cle de stockage
   // pour ce prospect => l'ancienne photo est ecrasee, elle n'occupe pas
   // d'espace supplementaire dans la base de donnees).
-  c.photo = pendingRenewPhotoDataUrl;
-  c.paiementCapture = pendingRenewPaiementDataUrl;
+  if(pendingRenewPhotoDataUrl) c.photo = pendingRenewPhotoDataUrl;
+  if(pendingRenewPaiementDataUrl) c.paiementCapture = pendingRenewPaiementDataUrl;
   // Le montant du renouvellement S'AJOUTE au solde de vente de cette fiche
   // (ex : contrat de 10 000 + renouvellement de 8 000 => 18 000).
   if(montant && Number(montant) > 0){
@@ -8479,10 +8540,10 @@ function bdOpenPay(id, mode){
   bdPayTarget = {id:id, mode:mode};
   const coms = bdComsOf(b);
   const lines = Object.keys(coms).map(u=> escapeHtml((commerciaux[u] && commerciaux[u].nom) || u)+" : <strong>"+formatFCFA(coms[u])+"</strong>").join("<br>");
-  document.getElementById("bdpay-title").textContent = mode === "cancel" ? "Annuler le paiement" : "Paiement effectué";
+  document.getElementById("bdpay-title").textContent = mode === "cancel" ? "Annuler la validation" : mode === "validate" ? "Valider le bordereau" : "Déduire la commission";
   document.getElementById("bdpay-info").innerHTML = (mode === "cancel"
-    ? "Les montants ci-dessous seront retirés des paiements versés :<br>"
-    : "Les montants ci-dessous seront ajoutés aux paiements déjà versés de chaque commercial :<br>") + (lines || "Aucune commission.");
+    ? "Les contrats réapparaîtront dans les contrats à tirer et ces montants redeviendront à payer :<br>"
+    : "Ces montants seront soustraits de la commission de chaque commercial :<br>") + (lines || "Aucune commission.");
   document.getElementById("bdpay-code").value = "";
   document.getElementById("bdpay-error").classList.add("hidden");
   document.getElementById("bdpay-modal").classList.remove("hidden");
@@ -8515,8 +8576,9 @@ async function bdConfirmPay(ev){
         writeStore(K_PAIEMENTS_PREFIX + p.uname, list);
       }
       b.paidAt = null; b.payIds = [];
+      b.validatedAt = null;
     } else {
-      if(b.paidAt){ bdClosePay(); return; }
+      if(b.paidAt || (bdPayTarget.mode === "validate" && b.validatedAt)){ bdClosePay(); return; }
       const coms = bdComsOf(b), today = localTodayISO(), payIds = [];
       for(const u of Object.keys(coms)){
         const montant = Math.round(Number(coms[u]) || 0);
@@ -8530,9 +8592,10 @@ async function bdConfirmPay(ev){
         payIds.push({uname:u, id:id, montant:montant});
       }
       b.paidAt = Date.now(); b.payIds = payIds;
+      if(!b.validatedAt) b.validatedAt = b.paidAt;
     }
     entry.usedAt = Date.now();
-    entry.usedFor = (bdPayTarget.mode === "cancel" ? "annulation du paiement du bordereau du " : "bordereau du ") + formatDateTime(b.createdAt);
+    entry.usedFor = (bdPayTarget.mode === "cancel" ? "annulation de la validation du bordereau du " : "bordereau du ") + formatDateTime(b.createdAt);
     writeStore(K_PAYCODES, payCodes);
     bdSaveIndex();
     bdClosePay();
@@ -8560,15 +8623,15 @@ function bdRenderSaved(){
     return '<div class="bd-saved-item">'
       + '<div class="bd-saved-head"><strong>Bordereau du '+escapeHtml(formatDateTime(b.createdAt))+'</strong>'
       + '<span class="bd-badge '+(ok ? 'ok' : 'wait')+'">'+(ok ? 'Validé le '+escapeHtml(formatDateTime(b.validatedAt)) : 'En attente de validation')+'</span></div>'
-      + (b.paidAt ? '<div style="margin:6px 0 0;"><span class="bd-badge ok">💰 Paiement effectué le '+escapeHtml(formatDateTime(b.paidAt))+'</span></div>' : '')
+      + (b.paidAt ? '<div style="margin:6px 0 0;"><span class="bd-badge ok">💰 Commission déduite le '+escapeHtml(formatDateTime(b.paidAt))+'</span></div>' : '')
       + '<div class="muted" style="font-size:12.5px;margin:4px 0 10px;">'+b.nContrats+' contrat'+(b.nContrats>1?'s':'')+' &middot; '+escapeHtml((b.agents||[]).join(", "))
       + ' &middot; Payé '+formatFCFA(b.totalPaye)+' &middot; Commission '+formatFCFA(b.totalCom)+'</div>'
       + '<div class="bd-saved-actions">'
       + '<button type="button" class="btn btn-ghost btn-sm" data-bd-act="docx" data-id="'+id+'">⬇ Word</button>'
       + '<button type="button" class="btn btn-ghost btn-sm" data-bd-act="pdf" data-id="'+id+'">⬇ PDF</button>'
       + (ok ? (b.paidAt
-              ? '<button type="button" class="btn btn-ghost btn-sm" data-bd-act="cancelpay" data-id="'+id+'">Annuler le paiement</button>'
-              : '<button type="button" class="btn btn-success btn-sm" data-bd-act="pay" data-id="'+id+'">💰 Paiement effectué</button>'
+              ? '<button type="button" class="btn btn-ghost btn-sm" data-bd-act="cancelpay" data-id="'+id+'">Annuler la validation</button>'
+              : '<button type="button" class="btn btn-success btn-sm" data-bd-act="pay" data-id="'+id+'">💰 Déduire la commission</button>'
                 + '<button type="button" class="btn btn-ghost btn-sm" data-bd-act="unvalidate" data-id="'+id+'">Annuler la validation</button>')
             : '<button type="button" class="btn btn-success btn-sm" data-bd-act="validate" data-id="'+id+'">✓ Valider ce bordereau</button>'
               + '<button type="button" class="btn btn-sm danger-outline" data-bd-act="delete" data-id="'+id+'">Supprimer</button>')
@@ -8589,13 +8652,7 @@ async function bdSavedAction(act, id, btn){
     else await bdRunPdf(doc.groups, btn, b.createdAt);
     return;
   }
-  if(act === "validate"){
-    if(!confirm("Valider ce bordereau ?\n\nLes "+b.nContrats+" contrat(s) qu'il contient ne réapparaîtront plus dans les prochains bordereaux (sauf en cas de renouvellement ou de nouveau contrat).")) return;
-    b.validatedAt = Date.now();
-    bdSaveIndex();
-    await renderAdminBordereau();
-    return;
-  }
+  if(act === "validate"){ bdOpenPay(id, "validate"); return; }
   if(act === "pay" || act === "cancelpay"){ bdOpenPay(id, act === "pay" ? "pay" : "cancel"); return; }
   if(act === "unvalidate"){
     if(!confirm("Annuler la validation de ce bordereau ?\n\nSes contrats réapparaîtront dans la liste des contrats à tirer.")) return;
